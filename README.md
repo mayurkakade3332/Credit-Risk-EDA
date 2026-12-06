@@ -45,6 +45,17 @@ are stored in Google Drive.
 
 [Download Datasets](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
 
+## Project Visualizations
+
+### Default Distribution
+![Default Distribution](images/default_distribution.png)
+
+### Correlation Analysis
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### Previous Loan Rejection Analysis
+![Loan Rejection](images/previous_loan_rejection.png)
+
 ## Author
 **Mayur Shivaji Kakade**
 
