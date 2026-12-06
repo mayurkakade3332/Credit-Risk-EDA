@@ -56,6 +56,26 @@ are stored in Google Drive.
 ### Previous Loan Rejection Analysis
 ![Loan Rejection](images/previous_loan_rejection.png)
 
+## Project Visualizations
+
+### 1. Default Distribution
+![Default Distribution](images/default_distribution.png)
+
+### 2. Income Distribution
+![Income Distribution](images/income_distribution.png)
+
+### 3. Education vs Default
+![Education vs Default](images/education_vs_default.png)
+
+### 4. Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 5. Previous Loan Rejection Analysis
+![Previous Loan Rejection](images/previous_loan_rejection.png)
+
+### 6. External Credit Score Analysis
+![External Credit Score](images/external_score.png)
+
 ## Author
 **Mayur Shivaji Kakade**
 
